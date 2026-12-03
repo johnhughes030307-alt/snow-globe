@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "snowglobe",
+  "version": "${version}",
+  "name": "Snow Globe",
+  "description": "Client-side winter magic that works on any server: snow falling in the world, frosty breath in cold biomes, jingle bells when you sprint, snowy sparkle trails, and a clean info HUD with coordinates, facing, biome, FPS, ping, clock and armor durability. H toggles the HUD, J toggles winter effects.",
+  "authors": ["Snow Globe Team"],
+  "license": "MIT",
+  "icon": "assets/snowglobe/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.snowglobe.client.SnowGlobeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
